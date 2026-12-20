@@ -1,0 +1,12 @@
+# Add as a top-level config override in your DSH profile
+# (<DSH_HOME>/profiles/web/cordis.patch.yml).
+# Replace all placeholders; never commit real tokens or QQ numbers.
+- id: dsh-onebot
+  name: dsh-onebot-qq
+  config:
+    mode: forward
+    url: ws://127.0.0.1:3001
+    accessToken: 'CHANGE_ME_TO_THE_SAME_TOKEN_AS_LLBOT'
+    adminUsers:
+      - 'YOUR_ADMIN_QQ_NUMBER'
+    workspacePath: '/absolute/path/to/workspace'
