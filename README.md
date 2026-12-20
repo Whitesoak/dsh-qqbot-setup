@@ -106,9 +106,11 @@ DSH 中已经加载 QQ Bot 通道插件，个人助手的功能示例包括账�
 
 ![QQ Bot 配置页](screenshots/dsh-qqbot-settings.png)
 
+![DSH OneBot bridge 配置与运行日志](screenshots/dsh-onebot-config.png)
+
 ![账单导出功能示例](screenshots/bill-export.png)
 
-> 截图已脱敏：左侧会话和项目名已替换为占位名称，WebSocket 地址已遮蔽；不含 QQ 号、Auth Token、access token 或 DSH 启动 token。实际 QQ 小号登录和 OneBot 连接需要在本地完成 Auth Token 配置及扫码，仓库不保存这些凭据。
+> 截图已脱敏：左侧会话和项目名已替换为占位名称，WebSocket 地址已遮蔽；不含 QQ 号、Auth Token、access token 或 DSH 启动 token。当前展示了 DSH 侧的 QQ Bot 插件界面以及 OneBot bridge 配置/运行日志；真实的 QQ 聊天和执行结果还需要在本地完成 Auth Token 配置和 QQ 小号扫码后才能产生。
 
 ## 文件
 
