@@ -1,8 +1,15 @@
-# DSH QQ Bot Setup
+# LuckyLilliaBot + DeepSeek Harness 个人 QQ 助手
 
-把个人 QQ 小号通过 OneBot 11 接入 DeepSeek Harness（DSH）的脱敏配置和安装脚本。
+把个人 QQ 小号通过 OneBot 11 接入 DeepSeek Harness（DSH），做成一个本地运行的个人 QQ 助手。
 
-> 本仓库只包含 QQ 机器人通道的搭建脚本、配置示例和脱敏截图；不包含 convServer 应用源码、用户数据或任何密码/token。
+## 用途
+
+- 和 DeepSeek Harness Agent 进行私聊、群聊对话
+- 让它处理个人账单数据、导出 Excel 账单
+- 整理本机文件、查询资料、执行自动化任务
+- 仅用于个人和小范围群聊，不用作群发、营销或公开运营
+
+本仓库用于说明和复现这个 QQ 机器人的接入方式：包含 LuckyLilliaBot 协议端安装脚本、DSH 插件配置示例、使用说明和脱敏功能截图；不包含用户数据、QQ 号、密码或任何 Auth Token / access token。
 
 ## 架构
 
@@ -25,7 +32,7 @@ DeepSeek Harness（web profile）
 
 QQ 个人账号协议端属于第三方方案，存在账号风控风险；建议只用小号。
 
-## 组件安装
+## 接入组件
 
 ### 1. 安装 DSH 插件
 
@@ -91,17 +98,17 @@ cd "$HOME/qqbot/LuckyLillia"
 4. DSH 中应出现对应会话并生成回复
 5. 机器人里可以试 `/status`、`/help`、`/doctor`
 
-## 截图
+## 功能截图
 
-DSH 中已经加载 QQ Bot 通道插件：
+DSH 中已经加载 QQ Bot 通道插件，个人助手的功能示例包括账单导出：
 
-![DSH home](screenshots/dsh-home.png)
+![DSH 与 QQ Bot](screenshots/dsh-home.png)
 
-![DSH QQ Bot settings](screenshots/dsh-qqbot-settings.png)
+![QQ Bot 配置页](screenshots/dsh-qqbot-settings.png)
 
 ![账单导出功能示例](screenshots/bill-export.png)
 
-> 截图已脱敏；不含 QQ 号、Auth Token、access token 或 DSH 启动 token。当前 QQ 小号登录和 OneBot 连接需要在本地完成 Auth Token 配置及扫码，仓库不保存这些凭据。
+> 截图已脱敏；不含 QQ 号、Auth Token、access token 或 DSH 启动 token。实际 QQ 小号登录和 OneBot 连接需要在本地完成 Auth Token 配置及扫码，仓库不保存这些凭据。
 
 ## 文件
 
